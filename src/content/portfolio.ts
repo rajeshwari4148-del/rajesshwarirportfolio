@@ -25,7 +25,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-import profilePhoto from "@/assets/rajeshwari-profile.jpg.asset.json";
+import profilePhoto from "@/assets/rajeshwari-portrait.jpg.asset.json";
 
 export const profile = {
   name: "Rajeshwari R",
