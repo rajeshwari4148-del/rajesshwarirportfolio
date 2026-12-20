@@ -304,7 +304,7 @@ export const learningUniverse: { icon: LucideIcon; label: string }[] = [
 
 /** Fill in `href` with the real link; while it is empty the card shows as "Coming soon". */
 export const contactLinks: { icon: LucideIcon; label: string; value: string; href: string }[] = [
-  { icon: Mail, label: "Email", value: "your.email@example.com", href: "" },
+  { icon: Mail, label: "Email", value: "rajeshwari4148@gmail.com", href: "mailto:rajeshwari4148@gmail.com" },
   { icon: Linkedin, label: "LinkedIn", value: "linkedin.com/in/your-profile", href: "" },
   { icon: Github, label: "GitHub", value: "github.com/your-username", href: "" },
   { icon: Instagram, label: "Instagram", value: "instagram.com/your-handle", href: "" },
