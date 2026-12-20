@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All site copy, lists and links live in `src/content/portfolio.ts`; section components in `src/components/site/` only render it. Why: the owner must be able to add projects, skills and achievements in one place.
+- Contact form rules live in `src/lib/contact.schema.ts` and are shared by the form and its server function. Why: one source of validation for browser and server.
